@@ -1,0 +1,19 @@
+
+server:
+  port: ${API_GATEWAY_SERVER_PORT}
+
+spring:
+  application:
+    name: ${API_GATEWAY_APP_NAME}
+
+  output:
+    ansi:
+      enabled: ALWAYS
+
+  cloud:
+    config:
+      uri: ${CONFIG_SERVER_URL}
+
+
+
+
